@@ -1,0 +1,45 @@
+package com.greet.dto;
+
+import com.greet.model.Role;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+
+public class UserResponseDto {
+
+    private Long id;
+    private String username;
+    private String email;
+    private Role role;
+
+//    public UserResponseDto() {
+//    }
+//
+//    public UserResponseDto(Long id, String username, String email, Role role) {
+//        this.id = id;
+//        this.username = username;
+//        this.email = email;
+//        this.role = role;
+//    }
+//
+//    public Long getId() {
+//        return id;
+//    }
+//
+//    public String getUsername() {
+//        return username;
+//    }
+//
+//    public String getEmail() {
+//        return email;
+//    }
+//
+//    public Role getRole() {
+//        return role;
+//    }
+}
