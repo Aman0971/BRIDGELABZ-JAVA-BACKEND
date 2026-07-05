@@ -11,6 +11,6 @@ public class GreetingServiceImpl implements GreetingService {
             return new Greeting("Hello World");
         }
 
-        return new Greeting("Hello " + name);
+        return new Greeting("Welcome " + name);
     }
 }
